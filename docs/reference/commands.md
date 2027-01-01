@@ -16,7 +16,7 @@ Print information about the editor, including where some files are expected to b
 
 `Acq` "acquires" its argument. It performs the same function that ++alt+right-button++ performs on a text object.
 
-In Acme and Anvail parlance, "acquire" is defined as the following. First, if the word or selection matches a plumbing rule, execute that plumbing rule. If there is no matching plumbing rule, then if the word or selection is a file or directory path and there is already a window open with that path as the filename portion of its tag, change focus to that window and make it visible. If there is not already a window open for that path, open one. Finally, if a plumbing rule is not executed and the path ends in `:N`, `#C`, or `!X` then go to line N, character C, or regex X of the file.
+In Acme and Anvil parlance, "acquire" is defined as the following. First, if the word or selection matches a plumbing rule, execute that plumbing rule. If there is no matching plumbing rule, then if the word or selection is a file or directory path and there is already a window open with that path as the filename portion of its tag, change focus to that window and make it visible. If there is not already a window open for that path, open one. Finally, if a plumbing rule is not executed and the path ends in `:N`, `#C`, or `!X` then go to line N, character C, or regex X of the file.
 
 ## Alias
 
